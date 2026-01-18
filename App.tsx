@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import {
   FileSpreadsheet,
-  Upload,      
+  Upload,
   BarChart3,
   PieChart as PieIcon,
   Filter,
@@ -208,4 +208,3 @@ const App: React.FC = () => {
 };
 
 export default App;
-  
